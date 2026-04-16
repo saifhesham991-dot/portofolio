@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Courses</title>
+    <link rel="stylesheet" href="_style.css">
+</head>
+<body>
+    <div class="container">
+<nav>
+    <a class="logo" href="#"><span>ZEEZ</span>
+        <span>  ORGANIZER</span>
+    </a>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">My Courses</a></li>
+        <li><a href="addcourses.html">Add Courses</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav> 
+<div class="content">
+    <div class="form">
+        <form>
+            <label for="CourseName">Course Name:</label>
+            <input type="text" id="CourseName" name="CourseName" required>
+
+            <label for="Instructor">Instructor:</label>
+            <input type="text" id="Instructor" name="Instructor" required>
+
+            <label for="creditHours">Credit Hours:</label>
+            <input type="number" id="creditHours" name="creditHours" min="1" max="4" required>
+
+            <label for="notes">Notes:</label>
+            <textarea id="notes" name="notes" placeholder="Any additional information about the course...(optional)"></textarea>
+
+            <button type="SAVE">Add Course</button>
+        </form>
+    </div>
+</body>
+</html>
